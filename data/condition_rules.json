@@ -1,0 +1,298 @@
+{
+    "rules": [
+        {
+            "id": "ACS_R1",
+            "condition": "ACS",
+            "logic": "troponin_i.high AND crp.high",
+            "bonus": 0.25,
+            "evidence": "ESC NSTEMI 2023"
+        },
+        {
+            "id": "ACS_R2",
+            "condition": "ACS",
+            "logic": "troponin_i.high AND ck_mb.high",
+            "bonus": 0.30,
+            "evidence": "AHA/ACC UA/NSTEMI"
+        },
+        {
+            "id": "ACS_R3",
+            "condition": "ACS",
+            "logic": "ldl.high AND hs_crp.high",
+            "bonus": 0.15,
+            "evidence": "JUPITER Trial"
+        },
+        {
+            "id": "ACS_R4",
+            "condition": "ACS",
+            "logic": "d_dimer.high AND troponin_i.high",
+            "bonus": 0.20,
+            "evidence": "ESC 2023"
+        },
+        {
+            "id": "STEMI_R1",
+            "condition": "STEMI",
+            "logic": "troponin_i.critical_high AND ck_mb.high",
+            "bonus": 0.35,
+            "evidence": "ESC STEMI 2023, SLCC STEMI"
+        },
+        {
+            "id": "STEMI_R2",
+            "condition": "STEMI",
+            "logic": "troponin_i.critical_high AND myoglobin.high",
+            "bonus": 0.30,
+            "evidence": "Braunwald Ch.55"
+        },
+        {
+            "id": "NSTEMI_R1",
+            "condition": "NSTEMI",
+            "logic": "troponin_i.high AND NOT troponin_i.critical_high",
+            "bonus": 0.25,
+            "evidence": "ESC NSTEMI 2023"
+        },
+        {
+            "id": "NSTEMI_R2",
+            "condition": "NSTEMI",
+            "logic": "troponin_i.high AND crp.high AND NOT ck_mb.critical_high",
+            "bonus": 0.20,
+            "evidence": "ESC 2023"
+        },
+        {
+            "id": "CAD_R1",
+            "condition": "chronic_cad",
+            "logic": "ldl.high AND hba1c.high",
+            "bonus": 0.25,
+            "evidence": "ESC CCS 2019, SL MOH NCD"
+        },
+        {
+            "id": "CAD_R2",
+            "condition": "chronic_cad",
+            "logic": "ldl.high AND hs_crp.high AND homocysteine.high",
+            "bonus": 0.20,
+            "evidence": "AHA"
+        },
+        {
+            "id": "CAD_R3",
+            "condition": "chronic_cad",
+            "logic": "total_cholesterol.high AND triglycerides.high",
+            "bonus": 0.15,
+            "evidence": "SL MOH NCD Guidelines"
+        },
+        {
+            "id": "CAD_R4",
+            "condition": "chronic_cad",
+            "logic": "hdl.low AND ldl.high",
+            "bonus": 0.20,
+            "evidence": "ATP III"
+        },
+        {
+            "id": "HFrEF_R1",
+            "condition": "HFrEF",
+            "logic": "bnp.high AND egfr.low",
+            "bonus": 0.30,
+            "evidence": "ESC HF 2023"
+        },
+        {
+            "id": "HFrEF_R2",
+            "condition": "HFrEF",
+            "logic": "nt_probnp.high AND sodium.low",
+            "bonus": 0.25,
+            "evidence": "ESC HF 2023"
+        },
+        {
+            "id": "HFrEF_R3",
+            "condition": "HFrEF",
+            "logic": "bnp.high AND hemoglobin.low AND albumin.low",
+            "bonus": 0.20,
+            "evidence": "Braunwald Ch.50"
+        },
+        {
+            "id": "HFrEF_R4",
+            "condition": "HFrEF",
+            "logic": "nt_probnp.high AND troponin_i.high",
+            "bonus": 0.20,
+            "evidence": "ESC HF 2023"
+        },
+        {
+            "id": "HFpEF_R1",
+            "condition": "HFpEF",
+            "logic": "bnp.high AND hba1c.high AND egfr.low",
+            "bonus": 0.25,
+            "evidence": "ESC HFpEF 2023"
+        },
+        {
+            "id": "HFpEF_R2",
+            "condition": "HFpEF",
+            "logic": "nt_probnp.high AND NOT nt_probnp.critical_high",
+            "bonus": 0.15,
+            "evidence": "ESC 2023"
+        },
+        {
+            "id": "AF_R1",
+            "condition": "atrial_fibrillation",
+            "logic": "tsh.low AND potassium.low",
+            "bonus": 0.25,
+            "evidence": "ESC AF 2024"
+        },
+        {
+            "id": "AF_R2",
+            "condition": "atrial_fibrillation",
+            "logic": "potassium.low AND magnesium.low",
+            "bonus": 0.30,
+            "evidence": "AHA 2020"
+        },
+        {
+            "id": "AF_R3",
+            "condition": "atrial_fibrillation",
+            "logic": "bnp.high AND tsh.low",
+            "bonus": 0.20,
+            "evidence": "ESC AF 2024"
+        },
+        {
+            "id": "VA_R1",
+            "condition": "ventricular_arrhythmia",
+            "logic": "potassium.high AND calcium.low",
+            "bonus": 0.30,
+            "evidence": "Braunwald Ch.37"
+        },
+        {
+            "id": "VA_R2",
+            "condition": "ventricular_arrhythmia",
+            "logic": "potassium.critical_high",
+            "bonus": 0.40,
+            "evidence": "AHA ACLS"
+        },
+        {
+            "id": "VA_R3",
+            "condition": "ventricular_arrhythmia",
+            "logic": "magnesium.low AND potassium.low",
+            "bonus": 0.30,
+            "evidence": "AHA"
+        },
+        {
+            "id": "HTN_R1",
+            "condition": "hypertensive_hd",
+            "logic": "creatinine.high AND egfr.low",
+            "bonus": 0.20,
+            "evidence": "SLCC Hypertension"
+        },
+        {
+            "id": "HTN_R2",
+            "condition": "hypertensive_hd",
+            "logic": "urine_albumin_creatinine_ratio.high AND egfr.low",
+            "bonus": 0.25,
+            "evidence": "ESC HTN 2023"
+        },
+        {
+            "id": "HTN_R3",
+            "condition": "hypertensive_hd",
+            "logic": "bnp.high AND creatinine.high",
+            "bonus": 0.20,
+            "evidence": "ESC 2023"
+        },
+        {
+            "id": "PE_R1",
+            "condition": "PE_risk",
+            "logic": "d_dimer.high AND troponin_i.high",
+            "bonus": 0.25,
+            "evidence": "ESC PE 2019"
+        },
+        {
+            "id": "PE_R2",
+            "condition": "PE_risk",
+            "logic": "d_dimer.high AND bnp.high",
+            "bonus": 0.20,
+            "evidence": "ESC PE 2019"
+        },
+        {
+            "id": "IE_R1",
+            "condition": "infective_endocarditis",
+            "logic": "crp.critical_high AND wbc.high",
+            "bonus": 0.30,
+            "evidence": "ESC IE 2023"
+        },
+        {
+            "id": "IE_R2",
+            "condition": "infective_endocarditis",
+            "logic": "crp.high AND esr.high AND procalcitonin.high",
+            "bonus": 0.25,
+            "evidence": "ESC IE 2023"
+        },
+        {
+            "id": "MYOC_R1",
+            "condition": "myocarditis",
+            "logic": "troponin_i.high AND crp.high AND wbc.high",
+            "bonus": 0.25,
+            "evidence": "ESC Myocarditis 2023"
+        },
+        {
+            "id": "MYOC_R2",
+            "condition": "myocarditis",
+            "logic": "troponin_i.high AND esr.high AND ck_total.high",
+            "bonus": 0.20,
+            "evidence": "Braunwald Ch.82"
+        },
+        {
+            "id": "TAMP_R1",
+            "condition": "cardiac_tamponade",
+            "logic": "bnp.high AND albumin.low AND crp.high",
+            "bonus": 0.20,
+            "evidence": "Harrison's"
+        },
+        {
+            "id": "AORT_R1",
+            "condition": "aortic_risk",
+            "logic": "d_dimer.high AND crp.high AND fibrinogen.high",
+            "bonus": 0.25,
+            "evidence": "ESC Aortic 2024"
+        },
+        {
+            "id": "VALV_R1",
+            "condition": "valvular_hd",
+            "logic": "bnp.high AND hemoglobin.low AND ldh.high",
+            "bonus": 0.20,
+            "evidence": "Braunwald Ch.75"
+        },
+        {
+            "id": "CM_R1",
+            "condition": "cardiomyopathy",
+            "logic": "bnp.high AND troponin_i.high AND ck_total.high",
+            "bonus": 0.25,
+            "evidence": "ESC CM 2023"
+        },
+        {
+            "id": "CM_R2",
+            "condition": "cardiomyopathy",
+            "logic": "nt_probnp.high AND tsh.high",
+            "bonus": 0.20,
+            "evidence": "ESC Thyroid"
+        },
+        {
+            "id": "PAD_R1",
+            "condition": "PAD",
+            "logic": "ldl.high AND hba1c.high AND hs_crp.high",
+            "bonus": 0.25,
+            "evidence": "ESC PAD 2024"
+        },
+        {
+            "id": "PAD_R2",
+            "condition": "PAD",
+            "logic": "homocysteine.high AND fibrinogen.high",
+            "bonus": 0.20,
+            "evidence": "AHA"
+        },
+        {
+            "id": "MICRO_R1",
+            "condition": "microvascular",
+            "logic": "hba1c.high AND hs_crp.high AND urine_albumin_creatinine_ratio.high",
+            "bonus": 0.25,
+            "evidence": "ESC 2023"
+        },
+        {
+            "id": "MICRO_R2",
+            "condition": "microvascular",
+            "logic": "hba1c.high AND hdl.low AND triglycerides.high",
+            "bonus": 0.20,
+            "evidence": "ADA/ESC"
+        }
+    ]
+}

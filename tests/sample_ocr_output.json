@@ -1,0 +1,119 @@
+{
+    "tests": [
+        {
+            "name": "Hemoglobin",
+            "value": "10.2",
+            "unit": "g/dL"
+        },
+        {
+            "name": "Hematocrit",
+            "value": "32",
+            "unit": "%"
+        },
+        {
+            "name": "WBC",
+            "value": "12.5",
+            "unit": "x10^3/uL"
+        },
+        {
+            "name": "Platelets",
+            "value": "180",
+            "unit": "x10^3/uL"
+        },
+        {
+            "name": "MCV",
+            "value": "78",
+            "unit": "fL"
+        },
+        {
+            "name": "ESR",
+            "value": "45",
+            "unit": "mm/hr"
+        },
+        {
+            "name": "S.Creatinine",
+            "value": "2.1",
+            "unit": "mg/dL"
+        },
+        {
+            "name": "Blood Urea",
+            "value": "48",
+            "unit": "mg/dL"
+        },
+        {
+            "name": "eGFR",
+            "value": "38",
+            "unit": "mL/min/1.73m2"
+        },
+        {
+            "name": "Sodium",
+            "value": "132",
+            "unit": "mEq/L"
+        },
+        {
+            "name": "Potassium",
+            "value": "5.8",
+            "unit": "mEq/L"
+        },
+        {
+            "name": "Total Cholesterol",
+            "value": "265",
+            "unit": "mg/dL"
+        },
+        {
+            "name": "LDL Cholesterol",
+            "value": "175",
+            "unit": "mg/dL"
+        },
+        {
+            "name": "HDL Cholesterol",
+            "value": "32",
+            "unit": "mg/dL"
+        },
+        {
+            "name": "Triglycerides",
+            "value": "220",
+            "unit": "mg/dL"
+        },
+        {
+            "name": "Fasting Blood Sugar",
+            "value": "142",
+            "unit": "mg/dL"
+        },
+        {
+            "name": "HbA1c",
+            "value": "8.2",
+            "unit": "%"
+        },
+        {
+            "name": "CRP",
+            "value": "18.5",
+            "unit": "mg/L"
+        },
+        {
+            "name": "ALT",
+            "value": "65",
+            "unit": "U/L"
+        },
+        {
+            "name": "AST",
+            "value": "58",
+            "unit": "U/L"
+        },
+        {
+            "name": "Albumin",
+            "value": "3.1",
+            "unit": "g/dL"
+        },
+        {
+            "name": "TSH",
+            "value": "6.2",
+            "unit": "mIU/L"
+        },
+        {
+            "name": "Uric Acid",
+            "value": "8.5",
+            "unit": "mg/dL"
+        }
+    ]
+}

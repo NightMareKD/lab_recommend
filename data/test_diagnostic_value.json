@@ -1,0 +1,226 @@
+{
+    "_meta": "Sensitivity of each test for each condition. 0.0 = no diagnostic value, 1.0 = gold standard.",
+    "troponin_i": {
+        "ACS": 0.95,
+        "STEMI": 0.97,
+        "NSTEMI": 0.95,
+        "myocarditis": 0.85,
+        "PE_risk": 0.40,
+        "cardiomyopathy": 0.50,
+        "ventricular_arrhythmia": 0.30,
+        "cardiac_tamponade": 0.35
+    },
+    "troponin_t": {
+        "ACS": 0.93,
+        "STEMI": 0.96,
+        "NSTEMI": 0.93,
+        "myocarditis": 0.83,
+        "PE_risk": 0.38,
+        "cardiomyopathy": 0.48
+    },
+    "ck_mb": {
+        "ACS": 0.70,
+        "STEMI": 0.85,
+        "NSTEMI": 0.60,
+        "myocarditis": 0.50,
+        "cardiomyopathy": 0.40
+    },
+    "ck_total": {
+        "myocarditis": 0.45,
+        "cardiomyopathy": 0.40,
+        "STEMI": 0.50
+    },
+    "myoglobin": {
+        "STEMI": 0.75,
+        "ACS": 0.55,
+        "myocarditis": 0.40
+    },
+    "bnp": {
+        "HFrEF": 0.95,
+        "HFpEF": 0.85,
+        "valvular_hd": 0.70,
+        "cardiomyopathy": 0.75,
+        "cardiac_tamponade": 0.55,
+        "PE_risk": 0.50,
+        "atrial_fibrillation": 0.45,
+        "hypertensive_hd": 0.50
+    },
+    "nt_probnp": {
+        "HFrEF": 0.95,
+        "HFpEF": 0.90,
+        "valvular_hd": 0.72,
+        "cardiomyopathy": 0.78,
+        "cardiac_tamponade": 0.58,
+        "PE_risk": 0.52,
+        "atrial_fibrillation": 0.48,
+        "hypertensive_hd": 0.55
+    },
+    "d_dimer": {
+        "PE_risk": 0.95,
+        "aortic_risk": 0.80,
+        "ACS": 0.30
+    },
+    "crp": {
+        "infective_endocarditis": 0.80,
+        "myocarditis": 0.70,
+        "ACS": 0.50,
+        "aortic_risk": 0.45,
+        "cardiac_tamponade": 0.40
+    },
+    "hs_crp": {
+        "chronic_cad": 0.65,
+        "ACS": 0.55,
+        "PAD": 0.60,
+        "microvascular": 0.55
+    },
+    "esr": {
+        "infective_endocarditis": 0.75,
+        "myocarditis": 0.60,
+        "cardiac_tamponade": 0.35
+    },
+    "procalcitonin": {
+        "infective_endocarditis": 0.85
+    },
+    "wbc": {
+        "infective_endocarditis": 0.65,
+        "myocarditis": 0.50
+    },
+    "ldl": {
+        "chronic_cad": 0.60,
+        "PAD": 0.55,
+        "ACS": 0.35,
+        "STEMI": 0.30,
+        "NSTEMI": 0.35,
+        "microvascular": 0.40
+    },
+    "hdl": {
+        "chronic_cad": 0.50,
+        "PAD": 0.45,
+        "microvascular": 0.40
+    },
+    "total_cholesterol": {
+        "chronic_cad": 0.50,
+        "PAD": 0.40
+    },
+    "triglycerides": {
+        "chronic_cad": 0.35,
+        "PAD": 0.30,
+        "microvascular": 0.35,
+        "HFpEF": 0.20
+    },
+    "hba1c": {
+        "chronic_cad": 0.55,
+        "PAD": 0.50,
+        "microvascular": 0.65,
+        "HFpEF": 0.40,
+        "cardiomyopathy": 0.25
+    },
+    "fasting_blood_sugar": {
+        "chronic_cad": 0.45,
+        "PAD": 0.40,
+        "microvascular": 0.55
+    },
+    "egfr": {
+        "HFrEF": 0.60,
+        "HFpEF": 0.55,
+        "hypertensive_hd": 0.65,
+        "chronic_cad": 0.30
+    },
+    "creatinine": {
+        "HFrEF": 0.55,
+        "HFpEF": 0.50,
+        "hypertensive_hd": 0.60,
+        "chronic_cad": 0.25
+    },
+    "blood_urea": {
+        "HFrEF": 0.45,
+        "hypertensive_hd": 0.40
+    },
+    "sodium": {
+        "HFrEF": 0.50,
+        "HFpEF": 0.35
+    },
+    "potassium": {
+        "ventricular_arrhythmia": 0.80,
+        "atrial_fibrillation": 0.55,
+        "HFrEF": 0.30
+    },
+    "magnesium": {
+        "ventricular_arrhythmia": 0.70,
+        "atrial_fibrillation": 0.55
+    },
+    "calcium": {
+        "ventricular_arrhythmia": 0.50,
+        "atrial_fibrillation": 0.30
+    },
+    "tsh": {
+        "atrial_fibrillation": 0.60,
+        "HFrEF": 0.30,
+        "cardiomyopathy": 0.35
+    },
+    "free_t4": {
+        "atrial_fibrillation": 0.50,
+        "HFrEF": 0.25
+    },
+    "free_t3": {
+        "atrial_fibrillation": 0.40
+    },
+    "homocysteine": {
+        "chronic_cad": 0.45,
+        "PAD": 0.50
+    },
+    "fibrinogen": {
+        "aortic_risk": 0.55,
+        "ACS": 0.35,
+        "PAD": 0.40,
+        "chronic_cad": 0.30
+    },
+    "albumin": {
+        "HFrEF": 0.40,
+        "HFpEF": 0.30,
+        "cardiac_tamponade": 0.35
+    },
+    "ldh": {
+        "valvular_hd": 0.55,
+        "STEMI": 0.40,
+        "aortic_risk": 0.30
+    },
+    "alt": {
+        "HFrEF": 0.30,
+        "cardiac_tamponade": 0.25
+    },
+    "ast": {
+        "HFrEF": 0.30,
+        "STEMI": 0.25,
+        "cardiac_tamponade": 0.25
+    },
+    "uric_acid": {
+        "HFrEF": 0.35,
+        "hypertensive_hd": 0.40,
+        "chronic_cad": 0.30
+    },
+    "urine_albumin_creatinine_ratio": {
+        "hypertensive_hd": 0.70,
+        "microvascular": 0.65,
+        "chronic_cad": 0.35
+    },
+    "inr": {
+        "PE_risk": 0.25,
+        "valvular_hd": 0.20
+    },
+    "lpa": {
+        "chronic_cad": 0.50,
+        "ACS": 0.35,
+        "PAD": 0.40
+    },
+    "apob": {
+        "chronic_cad": 0.50,
+        "PAD": 0.40
+    },
+    "hemoglobin": {
+        "HFrEF": 0.35,
+        "HFpEF": 0.30,
+        "valvular_hd": 0.40,
+        "infective_endocarditis": 0.30
+    }
+}

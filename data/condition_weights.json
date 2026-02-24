@@ -1,0 +1,233 @@
+{
+    "_meta": {
+        "description": "Logistic regression weights for P(condition) = sigmoid(sum(feature * weight) + bias). Pre-coded from literature.",
+        "source": "Derived from: Braunwald's Heart Disease 15th Ed, Harrison's 21st Ed, ESC 2023 Guidelines, AHA/ACC 2023",
+        "note": "Weights represent relative importance of each lab parameter for predicting each condition"
+    },
+    "ACS": {
+        "bias": -2.5,
+        "weights": {
+            "troponin_i": 3.5,
+            "troponin_t": 3.5,
+            "ck_mb": 2.0,
+            "myoglobin": 1.2,
+            "crp": 1.0,
+            "hs_crp": 1.2,
+            "ldl": 0.8,
+            "d_dimer": 0.7,
+            "fibrinogen": 0.5,
+            "hba1c": 0.6,
+            "total_cholesterol": 0.4
+        }
+    },
+    "STEMI": {
+        "bias": -3.5,
+        "weights": {
+            "troponin_i": 4.0,
+            "troponin_t": 4.0,
+            "ck_mb": 3.0,
+            "myoglobin": 2.0,
+            "ldh": 1.0,
+            "crp": 0.8,
+            "ast": 0.6
+        }
+    },
+    "NSTEMI": {
+        "bias": -2.8,
+        "weights": {
+            "troponin_i": 3.0,
+            "troponin_t": 3.0,
+            "ck_mb": 1.5,
+            "crp": 1.0,
+            "hs_crp": 1.2,
+            "ldl": 0.6,
+            "d_dimer": 0.5,
+            "fibrinogen": 0.4
+        }
+    },
+    "chronic_cad": {
+        "bias": -2.0,
+        "weights": {
+            "ldl": 2.0,
+            "hdl": -1.5,
+            "total_cholesterol": 1.2,
+            "triglycerides": 0.8,
+            "hba1c": 1.5,
+            "fasting_blood_sugar": 1.0,
+            "hs_crp": 1.2,
+            "homocysteine": 0.8,
+            "lpa": 0.7,
+            "apob": 0.6,
+            "uric_acid": 0.4,
+            "creatinine": 0.3,
+            "fibrinogen": 0.5
+        }
+    },
+    "HFrEF": {
+        "bias": -3.0,
+        "weights": {
+            "bnp": 3.5,
+            "nt_probnp": 3.5,
+            "troponin_i": 1.0,
+            "sodium": -1.5,
+            "egfr": -1.2,
+            "creatinine": 1.0,
+            "hemoglobin": -0.8,
+            "albumin": -0.7,
+            "alt": 0.4,
+            "ast": 0.4,
+            "uric_acid": 0.5,
+            "tsh": 0.3
+        }
+    },
+    "HFpEF": {
+        "bias": -2.8,
+        "weights": {
+            "bnp": 2.5,
+            "nt_probnp": 2.5,
+            "hba1c": 1.2,
+            "egfr": -1.0,
+            "creatinine": 0.8,
+            "hemoglobin": -0.6,
+            "uric_acid": 0.5,
+            "triglycerides": 0.4
+        }
+    },
+    "atrial_fibrillation": {
+        "bias": -2.5,
+        "weights": {
+            "tsh": -2.0,
+            "free_t4": 1.5,
+            "potassium": -1.5,
+            "magnesium": -1.5,
+            "bnp": 1.0,
+            "nt_probnp": 1.0,
+            "calcium": -0.5
+        }
+    },
+    "ventricular_arrhythmia": {
+        "bias": -3.0,
+        "weights": {
+            "potassium": 2.5,
+            "magnesium": -2.0,
+            "calcium": 1.5,
+            "troponin_i": 1.0,
+            "bnp": 0.5
+        }
+    },
+    "hypertensive_hd": {
+        "bias": -2.0,
+        "weights": {
+            "creatinine": 1.5,
+            "egfr": -1.5,
+            "urine_albumin_creatinine_ratio": 1.8,
+            "bnp": 1.0,
+            "nt_probnp": 1.0,
+            "potassium": 0.4,
+            "uric_acid": 0.5,
+            "hba1c": 0.6
+        }
+    },
+    "PE_risk": {
+        "bias": -3.5,
+        "weights": {
+            "d_dimer": 3.5,
+            "troponin_i": 1.2,
+            "bnp": 1.0,
+            "nt_probnp": 1.0,
+            "inr": 0.3
+        }
+    },
+    "infective_endocarditis": {
+        "bias": -4.0,
+        "weights": {
+            "crp": 2.5,
+            "wbc": 2.0,
+            "esr": 1.5,
+            "procalcitonin": 2.0,
+            "hemoglobin": -0.8,
+            "neutrophils": 1.0
+        }
+    },
+    "myocarditis": {
+        "bias": -3.5,
+        "weights": {
+            "troponin_i": 2.5,
+            "troponin_t": 2.5,
+            "crp": 1.5,
+            "esr": 1.0,
+            "wbc": 1.0,
+            "ck_total": 0.8,
+            "bnp": 0.6,
+            "ldh": 0.5
+        }
+    },
+    "cardiac_tamponade": {
+        "bias": -4.5,
+        "weights": {
+            "bnp": 1.5,
+            "nt_probnp": 1.5,
+            "albumin": -1.2,
+            "crp": 1.0,
+            "troponin_i": 0.8
+        }
+    },
+    "aortic_risk": {
+        "bias": -4.0,
+        "weights": {
+            "d_dimer": 3.0,
+            "crp": 1.5,
+            "fibrinogen": 1.5,
+            "ldh": 0.5,
+            "wbc": 0.5
+        }
+    },
+    "valvular_hd": {
+        "bias": -3.5,
+        "weights": {
+            "bnp": 2.0,
+            "nt_probnp": 2.0,
+            "hemoglobin": -1.0,
+            "ldh": 1.5,
+            "total_bilirubin": 0.5,
+            "inr": 0.3
+        }
+    },
+    "cardiomyopathy": {
+        "bias": -3.0,
+        "weights": {
+            "bnp": 2.5,
+            "nt_probnp": 2.5,
+            "troponin_i": 1.5,
+            "ck_total": 1.0,
+            "tsh": 0.8,
+            "hemoglobin": -0.5,
+            "alt": 0.3,
+            "ast": 0.3
+        }
+    },
+    "PAD": {
+        "bias": -2.5,
+        "weights": {
+            "ldl": 1.8,
+            "hba1c": 1.5,
+            "hs_crp": 1.2,
+            "homocysteine": 1.0,
+            "fibrinogen": 0.8,
+            "total_cholesterol": 0.6,
+            "triglycerides": 0.4,
+            "creatinine": 0.5
+        }
+    },
+    "microvascular": {
+        "bias": -3.0,
+        "weights": {
+            "hba1c": 2.0,
+            "hs_crp": 1.5,
+            "urine_albumin_creatinine_ratio": 1.5,
+            "hdl": -1.0,
+            "triglycerides": 0.8,
+            "homocysteine": 0.6
+        }
+    }
+}

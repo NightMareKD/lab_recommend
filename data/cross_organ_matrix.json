@@ -1,0 +1,375 @@
+{
+    "mappings": [
+        {
+            "parameter": "egfr",
+            "direction": "low",
+            "organ": "Kidney",
+            "pathway": "Cardiorenal syndrome",
+            "weight": 0.70,
+            "conditions_affected": [
+                "HFrEF",
+                "HFpEF",
+                "hypertensive_hd"
+            ],
+            "evidence": "ESC 2023, Braunwald Ch.98"
+        },
+        {
+            "parameter": "creatinine",
+            "direction": "high",
+            "organ": "Kidney",
+            "pathway": "Renal impairment → fluid overload",
+            "weight": 0.65,
+            "conditions_affected": [
+                "HFrEF",
+                "HFpEF",
+                "hypertensive_hd"
+            ],
+            "evidence": "KDIGO 2024"
+        },
+        {
+            "parameter": "blood_urea",
+            "direction": "high",
+            "organ": "Kidney",
+            "pathway": "Uremic cardiomyopathy",
+            "weight": 0.50,
+            "conditions_affected": [
+                "HFrEF",
+                "cardiomyopathy"
+            ],
+            "evidence": "Harrison's Ch.305"
+        },
+        {
+            "parameter": "urine_albumin_creatinine_ratio",
+            "direction": "high",
+            "organ": "Kidney",
+            "pathway": "Microvascular damage",
+            "weight": 0.55,
+            "conditions_affected": [
+                "hypertensive_hd",
+                "chronic_cad",
+                "microvascular"
+            ],
+            "evidence": "SL MOH NCD Guidelines"
+        },
+        {
+            "parameter": "hba1c",
+            "direction": "high",
+            "organ": "Endocrine",
+            "pathway": "Atherosclerosis acceleration",
+            "weight": 0.80,
+            "conditions_affected": [
+                "chronic_cad",
+                "ACS",
+                "PAD",
+                "microvascular"
+            ],
+            "evidence": "AHA/ACC 2023, SLCC IHD Guidelines"
+        },
+        {
+            "parameter": "fasting_blood_sugar",
+            "direction": "high",
+            "organ": "Endocrine",
+            "pathway": "Diabetic cardiomyopathy",
+            "weight": 0.60,
+            "conditions_affected": [
+                "chronic_cad",
+                "HFpEF",
+                "microvascular",
+                "cardiomyopathy"
+            ],
+            "evidence": "ESC DM Guidelines 2023"
+        },
+        {
+            "parameter": "potassium",
+            "direction": "high",
+            "organ": "Electrolyte",
+            "pathway": "Arrhythmia (hyperkalemia)",
+            "weight": 0.90,
+            "conditions_affected": [
+                "ventricular_arrhythmia",
+                "atrial_fibrillation"
+            ],
+            "evidence": "Braunwald Ch.37"
+        },
+        {
+            "parameter": "potassium",
+            "direction": "low",
+            "organ": "Electrolyte",
+            "pathway": "Arrhythmia (hypokalemia)",
+            "weight": 0.85,
+            "conditions_affected": [
+                "ventricular_arrhythmia",
+                "atrial_fibrillation"
+            ],
+            "evidence": "Braunwald Ch.37"
+        },
+        {
+            "parameter": "magnesium",
+            "direction": "low",
+            "organ": "Electrolyte",
+            "pathway": "Torsades de Pointes / AF",
+            "weight": 0.75,
+            "conditions_affected": [
+                "ventricular_arrhythmia",
+                "atrial_fibrillation"
+            ],
+            "evidence": "AHA 2020"
+        },
+        {
+            "parameter": "calcium",
+            "direction": "high",
+            "organ": "Electrolyte",
+            "pathway": "QT shortening / arrhythmia",
+            "weight": 0.65,
+            "conditions_affected": [
+                "ventricular_arrhythmia"
+            ],
+            "evidence": "Harrison's Ch.307"
+        },
+        {
+            "parameter": "calcium",
+            "direction": "low",
+            "organ": "Electrolyte",
+            "pathway": "QT prolongation",
+            "weight": 0.70,
+            "conditions_affected": [
+                "ventricular_arrhythmia"
+            ],
+            "evidence": "Harrison's Ch.307"
+        },
+        {
+            "parameter": "sodium",
+            "direction": "low",
+            "organ": "Electrolyte",
+            "pathway": "HF exacerbation marker",
+            "weight": 0.55,
+            "conditions_affected": [
+                "HFrEF",
+                "HFpEF"
+            ],
+            "evidence": "ESC HF 2023"
+        },
+        {
+            "parameter": "crp",
+            "direction": "high",
+            "organ": "Inflammation",
+            "pathway": "Plaque instability / endocarditis",
+            "weight": 0.60,
+            "conditions_affected": [
+                "ACS",
+                "STEMI",
+                "NSTEMI",
+                "infective_endocarditis",
+                "myocarditis"
+            ],
+            "evidence": "ESC 2023"
+        },
+        {
+            "parameter": "hs_crp",
+            "direction": "high",
+            "organ": "Inflammation",
+            "pathway": "Chronic vascular inflammation",
+            "weight": 0.65,
+            "conditions_affected": [
+                "chronic_cad",
+                "ACS",
+                "PAD",
+                "microvascular"
+            ],
+            "evidence": "JUPITER Trial, AHA"
+        },
+        {
+            "parameter": "tsh",
+            "direction": "high",
+            "organ": "Thyroid",
+            "pathway": "Hypothyroid cardiomyopathy / bradycardia",
+            "weight": 0.50,
+            "conditions_affected": [
+                "HFrEF",
+                "atrial_fibrillation",
+                "cardiomyopathy"
+            ],
+            "evidence": "ESC Thyroid & Heart 2021"
+        },
+        {
+            "parameter": "tsh",
+            "direction": "low",
+            "organ": "Thyroid",
+            "pathway": "Thyrotoxic heart / AF",
+            "weight": 0.70,
+            "conditions_affected": [
+                "atrial_fibrillation",
+                "HFrEF"
+            ],
+            "evidence": "ESC 2021"
+        },
+        {
+            "parameter": "free_t4",
+            "direction": "high",
+            "organ": "Thyroid",
+            "pathway": "Hyperthyroid tachycardia / AF",
+            "weight": 0.60,
+            "conditions_affected": [
+                "atrial_fibrillation",
+                "HFrEF"
+            ],
+            "evidence": "Harrison's Ch.376"
+        },
+        {
+            "parameter": "alt",
+            "direction": "high",
+            "organ": "Liver",
+            "pathway": "Congestive hepatopathy",
+            "weight": 0.40,
+            "conditions_affected": [
+                "HFrEF",
+                "cardiac_tamponade"
+            ],
+            "evidence": "Braunwald Ch.25"
+        },
+        {
+            "parameter": "ast",
+            "direction": "high",
+            "organ": "Liver",
+            "pathway": "Congestive hepatopathy / ischemic hepatitis",
+            "weight": 0.45,
+            "conditions_affected": [
+                "HFrEF",
+                "ACS",
+                "cardiac_tamponade"
+            ],
+            "evidence": "Braunwald Ch.25"
+        },
+        {
+            "parameter": "hemoglobin",
+            "direction": "low",
+            "organ": "Hematology",
+            "pathway": "High-output cardiac failure",
+            "weight": 0.60,
+            "conditions_affected": [
+                "HFrEF",
+                "HFpEF",
+                "chronic_cad"
+            ],
+            "evidence": "ESC Anemia in HF 2023"
+        },
+        {
+            "parameter": "uric_acid",
+            "direction": "high",
+            "organ": "Metabolic",
+            "pathway": "Endothelial dysfunction",
+            "weight": 0.50,
+            "conditions_affected": [
+                "hypertensive_hd",
+                "chronic_cad",
+                "HFrEF"
+            ],
+            "evidence": "EULAR/ACC"
+        },
+        {
+            "parameter": "d_dimer",
+            "direction": "high",
+            "organ": "Coagulation",
+            "pathway": "Thrombotic / PE risk",
+            "weight": 0.75,
+            "conditions_affected": [
+                "PE_risk",
+                "aortic_risk",
+                "ACS"
+            ],
+            "evidence": "ESC PE 2019"
+        },
+        {
+            "parameter": "homocysteine",
+            "direction": "high",
+            "organ": "Metabolic",
+            "pathway": "Atherosclerosis / endothelial injury",
+            "weight": 0.55,
+            "conditions_affected": [
+                "chronic_cad",
+                "PAD",
+                "ACS"
+            ],
+            "evidence": "AHA Statement"
+        },
+        {
+            "parameter": "albumin",
+            "direction": "low",
+            "organ": "Liver/Nutrition",
+            "pathway": "Prognostic marker in HF",
+            "weight": 0.45,
+            "conditions_affected": [
+                "HFrEF",
+                "HFpEF",
+                "cardiac_tamponade"
+            ],
+            "evidence": "ESC HF 2023"
+        },
+        {
+            "parameter": "fibrinogen",
+            "direction": "high",
+            "organ": "Coagulation",
+            "pathway": "Thrombotic / atherosclerotic risk",
+            "weight": 0.60,
+            "conditions_affected": [
+                "ACS",
+                "chronic_cad",
+                "PAD",
+                "aortic_risk"
+            ],
+            "evidence": "Framingham Study"
+        },
+        {
+            "parameter": "ldl",
+            "direction": "high",
+            "organ": "Lipid",
+            "pathway": "Atherosclerotic plaque buildup",
+            "weight": 0.75,
+            "conditions_affected": [
+                "chronic_cad",
+                "ACS",
+                "PAD",
+                "STEMI",
+                "NSTEMI"
+            ],
+            "evidence": "SL MOH NCD, ESC Dyslipidemia 2019"
+        },
+        {
+            "parameter": "hdl",
+            "direction": "low",
+            "organ": "Lipid",
+            "pathway": "Reduced atheroprotection",
+            "weight": 0.50,
+            "conditions_affected": [
+                "chronic_cad",
+                "ACS",
+                "PAD"
+            ],
+            "evidence": "SL MOH NCD"
+        },
+        {
+            "parameter": "triglycerides",
+            "direction": "high",
+            "organ": "Lipid",
+            "pathway": "Atherogenic dyslipidemia",
+            "weight": 0.45,
+            "conditions_affected": [
+                "chronic_cad",
+                "PAD"
+            ],
+            "evidence": "SL MOH NCD"
+        },
+        {
+            "parameter": "wbc",
+            "direction": "high",
+            "organ": "Hematology",
+            "pathway": "Systemic inflammation / infection",
+            "weight": 0.40,
+            "conditions_affected": [
+                "infective_endocarditis",
+                "myocarditis"
+            ],
+            "evidence": "ESC IE 2023"
+        }
+    ]
+}

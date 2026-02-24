@@ -1,0 +1,292 @@
+{
+  "hemoglobin": {
+    "canonical": "hemoglobin",
+    "aliases": ["Hb", "HGB", "Haemoglobin", "Hemoglobin", "Hgb", "HB"],
+    "default_unit": "g/dL"
+  },
+  "hematocrit": {
+    "canonical": "hematocrit",
+    "aliases": ["Hct", "HCT", "PCV", "Packed Cell Volume"],
+    "default_unit": "%"
+  },
+  "rbc": {
+    "canonical": "rbc",
+    "aliases": ["RBC", "Red Blood Cells", "Red Cell Count", "Erythrocytes", "RBC Count"],
+    "default_unit": "x10^6/uL"
+  },
+  "wbc": {
+    "canonical": "wbc",
+    "aliases": ["WBC", "White Blood Cells", "White Cell Count", "Leucocytes", "Leukocytes", "WBC Count", "Total WBC"],
+    "default_unit": "x10^3/uL"
+  },
+  "platelets": {
+    "canonical": "platelets",
+    "aliases": ["PLT", "Platelet Count", "Thrombocytes", "Plt", "PLATELETS"],
+    "default_unit": "x10^3/uL"
+  },
+  "mcv": {
+    "canonical": "mcv",
+    "aliases": ["MCV", "Mean Corpuscular Volume", "Mean Cell Volume"],
+    "default_unit": "fL"
+  },
+  "mch": {
+    "canonical": "mch",
+    "aliases": ["MCH", "Mean Corpuscular Hemoglobin", "Mean Cell Haemoglobin"],
+    "default_unit": "pg"
+  },
+  "mchc": {
+    "canonical": "mchc",
+    "aliases": ["MCHC", "Mean Corpuscular Hemoglobin Concentration"],
+    "default_unit": "g/dL"
+  },
+  "neutrophils": {
+    "canonical": "neutrophils",
+    "aliases": ["Neutrophils", "Neut", "NEUT", "Neutrophil %", "Neutrophil Count"],
+    "default_unit": "%"
+  },
+  "lymphocytes": {
+    "canonical": "lymphocytes",
+    "aliases": ["Lymphocytes", "Lymph", "LYMPH", "Lymphocyte %"],
+    "default_unit": "%"
+  },
+  "esr": {
+    "canonical": "esr",
+    "aliases": ["ESR", "Erythrocyte Sedimentation Rate", "Sed Rate"],
+    "default_unit": "mm/hr"
+  },
+  "creatinine": {
+    "canonical": "creatinine",
+    "aliases": ["Creatinine", "S.Creatinine", "Serum Creatinine", "S. Creatinine", "Cr", "CREAT", "Creat"],
+    "default_unit": "mg/dL"
+  },
+  "blood_urea": {
+    "canonical": "blood_urea",
+    "aliases": ["Blood Urea", "Urea", "BUN", "Blood Urea Nitrogen", "S. Urea", "Serum Urea"],
+    "default_unit": "mg/dL"
+  },
+  "egfr": {
+    "canonical": "egfr",
+    "aliases": ["eGFR", "GFR", "Estimated GFR", "Glomerular Filtration Rate"],
+    "default_unit": "mL/min/1.73m2"
+  },
+  "sodium": {
+    "canonical": "sodium",
+    "aliases": ["Na", "Na+", "Sodium", "S. Sodium", "Serum Sodium"],
+    "default_unit": "mEq/L"
+  },
+  "potassium": {
+    "canonical": "potassium",
+    "aliases": ["K", "K+", "Potassium", "S. Potassium", "Serum Potassium"],
+    "default_unit": "mEq/L"
+  },
+  "calcium": {
+    "canonical": "calcium",
+    "aliases": ["Ca", "Ca2+", "Calcium", "S. Calcium", "Serum Calcium", "Total Calcium"],
+    "default_unit": "mg/dL"
+  },
+  "magnesium": {
+    "canonical": "magnesium",
+    "aliases": ["Mg", "Mg2+", "Magnesium", "S. Magnesium", "Serum Magnesium"],
+    "default_unit": "mg/dL"
+  },
+  "chloride": {
+    "canonical": "chloride",
+    "aliases": ["Cl", "Cl-", "Chloride", "S. Chloride", "Serum Chloride"],
+    "default_unit": "mEq/L"
+  },
+  "total_cholesterol": {
+    "canonical": "total_cholesterol",
+    "aliases": ["Total Cholesterol", "TC", "Cholesterol", "S. Cholesterol", "Serum Cholesterol", "T. Cholesterol"],
+    "default_unit": "mg/dL"
+  },
+  "ldl": {
+    "canonical": "ldl",
+    "aliases": ["LDL", "LDL Cholesterol", "LDL-C", "Low Density Lipoprotein", "LDL Cholesterol (Direct)"],
+    "default_unit": "mg/dL"
+  },
+  "hdl": {
+    "canonical": "hdl",
+    "aliases": ["HDL", "HDL Cholesterol", "HDL-C", "High Density Lipoprotein"],
+    "default_unit": "mg/dL"
+  },
+  "triglycerides": {
+    "canonical": "triglycerides",
+    "aliases": ["Triglycerides", "TG", "Trigs", "S. Triglycerides", "Serum Triglycerides"],
+    "default_unit": "mg/dL"
+  },
+  "vldl": {
+    "canonical": "vldl",
+    "aliases": ["VLDL", "VLDL Cholesterol", "Very Low Density"],
+    "default_unit": "mg/dL"
+  },
+  "fasting_blood_sugar": {
+    "canonical": "fasting_blood_sugar",
+    "aliases": ["FBS", "Fasting Blood Sugar", "Fasting Glucose", "Fasting Blood Glucose", "FBG", "F.B.S"],
+    "default_unit": "mg/dL"
+  },
+  "random_blood_sugar": {
+    "canonical": "random_blood_sugar",
+    "aliases": ["RBS", "Random Blood Sugar", "Random Glucose", "Random Blood Glucose"],
+    "default_unit": "mg/dL"
+  },
+  "hba1c": {
+    "canonical": "hba1c",
+    "aliases": ["HbA1c", "HbA1C", "Hb A1c", "Glycated Hemoglobin", "Glycosylated Hemoglobin", "A1C", "A1c", "Glycated Hb"],
+    "default_unit": "%"
+  },
+  "troponin_i": {
+    "canonical": "troponin_i",
+    "aliases": ["Troponin I", "cTnI", "Cardiac Troponin I", "Trop I", "hs-TnI", "High Sensitivity Troponin I"],
+    "default_unit": "ng/mL"
+  },
+  "troponin_t": {
+    "canonical": "troponin_t",
+    "aliases": ["Troponin T", "cTnT", "Cardiac Troponin T", "Trop T", "hs-TnT", "High Sensitivity Troponin T"],
+    "default_unit": "ng/mL"
+  },
+  "ck_mb": {
+    "canonical": "ck_mb",
+    "aliases": ["CK-MB", "CKMB", "CK MB", "Creatine Kinase MB", "CK-MB Mass"],
+    "default_unit": "ng/mL"
+  },
+  "ck_total": {
+    "canonical": "ck_total",
+    "aliases": ["CK", "CPK", "Creatine Kinase", "Total CK", "CK Total", "Creatine Phosphokinase"],
+    "default_unit": "U/L"
+  },
+  "bnp": {
+    "canonical": "bnp",
+    "aliases": ["BNP", "Brain Natriuretic Peptide", "B-type Natriuretic Peptide"],
+    "default_unit": "pg/mL"
+  },
+  "nt_probnp": {
+    "canonical": "nt_probnp",
+    "aliases": ["NT-proBNP", "NTproBNP", "NT pro BNP", "N-terminal pro-BNP", "ProBNP"],
+    "default_unit": "pg/mL"
+  },
+  "crp": {
+    "canonical": "crp",
+    "aliases": ["CRP", "C-Reactive Protein", "C Reactive Protein"],
+    "default_unit": "mg/L"
+  },
+  "hs_crp": {
+    "canonical": "hs_crp",
+    "aliases": ["hs-CRP", "hsCRP", "High Sensitivity CRP", "High-sensitivity C-Reactive Protein", "hs CRP"],
+    "default_unit": "mg/L"
+  },
+  "d_dimer": {
+    "canonical": "d_dimer",
+    "aliases": ["D-Dimer", "D Dimer", "DDimer", "Fibrin Degradation"],
+    "default_unit": "ng/mL"
+  },
+  "fibrinogen": {
+    "canonical": "fibrinogen",
+    "aliases": ["Fibrinogen", "Plasma Fibrinogen"],
+    "default_unit": "mg/dL"
+  },
+  "myoglobin": {
+    "canonical": "myoglobin",
+    "aliases": ["Myoglobin", "Myo"],
+    "default_unit": "ng/mL"
+  },
+  "ldh": {
+    "canonical": "ldh",
+    "aliases": ["LDH", "Lactate Dehydrogenase", "LD"],
+    "default_unit": "U/L"
+  },
+  "alt": {
+    "canonical": "alt",
+    "aliases": ["ALT", "SGPT", "Alanine Aminotransferase", "Alanine Transaminase", "S.G.P.T"],
+    "default_unit": "U/L"
+  },
+  "ast": {
+    "canonical": "ast",
+    "aliases": ["AST", "SGOT", "Aspartate Aminotransferase", "Aspartate Transaminase", "S.G.O.T"],
+    "default_unit": "U/L"
+  },
+  "alp": {
+    "canonical": "alp",
+    "aliases": ["ALP", "Alkaline Phosphatase", "Alk Phos"],
+    "default_unit": "U/L"
+  },
+  "total_bilirubin": {
+    "canonical": "total_bilirubin",
+    "aliases": ["Total Bilirubin", "T. Bilirubin", "Bilirubin Total", "Bilirubin (Total)"],
+    "default_unit": "mg/dL"
+  },
+  "direct_bilirubin": {
+    "canonical": "direct_bilirubin",
+    "aliases": ["Direct Bilirubin", "D. Bilirubin", "Bilirubin Direct", "Conjugated Bilirubin"],
+    "default_unit": "mg/dL"
+  },
+  "albumin": {
+    "canonical": "albumin",
+    "aliases": ["Albumin", "S. Albumin", "Serum Albumin", "Alb"],
+    "default_unit": "g/dL"
+  },
+  "total_protein": {
+    "canonical": "total_protein",
+    "aliases": ["Total Protein", "T. Protein", "Serum Protein", "S. Protein"],
+    "default_unit": "g/dL"
+  },
+  "tsh": {
+    "canonical": "tsh",
+    "aliases": ["TSH", "Thyroid Stimulating Hormone", "Thyrotropin", "S. TSH"],
+    "default_unit": "mIU/L"
+  },
+  "free_t3": {
+    "canonical": "free_t3",
+    "aliases": ["Free T3", "FT3", "Free Triiodothyronine", "T3 Free"],
+    "default_unit": "pg/mL"
+  },
+  "free_t4": {
+    "canonical": "free_t4",
+    "aliases": ["Free T4", "FT4", "Free Thyroxine", "T4 Free"],
+    "default_unit": "ng/dL"
+  },
+  "uric_acid": {
+    "canonical": "uric_acid",
+    "aliases": ["Uric Acid", "S. Uric Acid", "Serum Uric Acid", "UA"],
+    "default_unit": "mg/dL"
+  },
+  "homocysteine": {
+    "canonical": "homocysteine",
+    "aliases": ["Homocysteine", "Hcy", "S. Homocysteine"],
+    "default_unit": "umol/L"
+  },
+  "procalcitonin": {
+    "canonical": "procalcitonin",
+    "aliases": ["Procalcitonin", "PCT"],
+    "default_unit": "ng/mL"
+  },
+  "inr": {
+    "canonical": "inr",
+    "aliases": ["INR", "International Normalised Ratio", "International Normalized Ratio", "PT/INR"],
+    "default_unit": "ratio"
+  },
+  "pt": {
+    "canonical": "pt",
+    "aliases": ["PT", "Prothrombin Time"],
+    "default_unit": "seconds"
+  },
+  "aptt": {
+    "canonical": "aptt",
+    "aliases": ["APTT", "aPTT", "Activated Partial Thromboplastin Time", "PTT"],
+    "default_unit": "seconds"
+  },
+  "urine_albumin_creatinine_ratio": {
+    "canonical": "urine_albumin_creatinine_ratio",
+    "aliases": ["uACR", "ACR", "Albumin Creatinine Ratio", "Urine ACR", "Microalbumin/Creatinine"],
+    "default_unit": "mg/g"
+  },
+  "lpa": {
+    "canonical": "lpa",
+    "aliases": ["Lp(a)", "Lipoprotein(a)", "Lipoprotein a", "Lp a"],
+    "default_unit": "mg/dL"
+  },
+  "apob": {
+    "canonical": "apob",
+    "aliases": ["ApoB", "Apolipoprotein B", "Apo B"],
+    "default_unit": "mg/dL"
+  }
+}
